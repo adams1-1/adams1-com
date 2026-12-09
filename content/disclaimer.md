@@ -2,7 +2,7 @@
 title: "Disclaimer"
 description: "Disclaimer for adams1.com"
 slug: "disclaimer"
-date: 2026-12-06
+date: 2026-12-09
 weight: 9999
 ---
 

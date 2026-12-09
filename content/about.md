@@ -2,7 +2,7 @@
 title: "About"
 description: "About this site"
 slug: "about"
-date: 2026-12-06
+date: 2026-12-09
 weight: 9999
 ---
 
